@@ -1,0 +1,21 @@
+{
+  "session": "wrist_camera\\recordings\\session_20260703_104414",
+  "output_dir": "C:\\Users\\puyan\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\0_Graduate Students\\Tianqin Puyang\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\session_20260703_104414",
+  "processed_frames": 90,
+  "success_count_excluding_first": 89,
+  "failure_count": 0,
+  "success_rate_excluding_first": 1.0,
+  "final_xyz_m": [
+    0.000157,
+    0.000774,
+    0.00045
+  ],
+  "method": "hybrid",
+  "backend": "opencv_pnp",
+  "process_every": 1,
+  "odom_size": [
+    320,
+    240
+  ],
+  "max_depth_m": 1.0
+}

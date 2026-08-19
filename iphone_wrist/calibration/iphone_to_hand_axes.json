@@ -1,0 +1,31 @@
+{
+  "calibration_name": "iphone_record3d_to_jinn_hand_axes_initial_guess",
+  "created_for": "iPhone-only wrist pose trust testing",
+  "provisional": true,
+  "units": "meters_degrees",
+  "hand_coordinate_convention": {
+    "x_positive": "left",
+    "y_positive": "forward",
+    "z_positive": "down"
+  },
+  "record3d_arkit_assumption": {
+    "x_positive": "right",
+    "y_positive": "up",
+    "z_positive": "backward_from_camera_forward"
+  },
+  "hand_axes_in_iphone_zeroed_frame": [
+    [0.0, 0.0, -1.0],
+    [0.0, -1.0, 0.0],
+    [-1.0, 0.0, 0.0]
+  ],
+  "translation_m_in_hand_frame": [0.0, 0.0, 0.0],
+  "wrist_position_in_iphone_zeroed_frame_m": [0.0, 0.0, 0.0],
+  "wrist_position_in_hand_frame_m": [0.0, 0.0, 0.0],
+  "notes": [
+    "Updated after iphone_wrist_xyz_20260727_150630. In that test the intended motion order was up/down, left/right, forward/back, while the output dominant axes were X, Y, Z. This remaps old X->new Z, old Y->new X, and old Z->new Y.",
+    "wrist_position_in_iphone_zeroed_frame_m is the vector from the iPhone/Record3D camera origin to the desired wrist pivot, expressed in the zeroed iPhone frame. It is used as a lever-arm correction so pure wrist rotation does not create artificial lateral translation.",
+    "wrist_position_in_hand_frame_m is informational/diagnostic. The code uses wrist_position_in_iphone_zeroed_frame_m directly.",
+    "The recorder zeros position and orientation from the first still seconds of each run before this axis remap is applied.",
+    "If the first axis-direction tests show an axis is flipped or swapped, edit only hand_axes_in_iphone_zeroed_frame and rerun processing."
+  ]
+}

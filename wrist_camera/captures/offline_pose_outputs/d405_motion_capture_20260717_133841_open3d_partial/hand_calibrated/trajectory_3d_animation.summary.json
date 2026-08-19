@@ -1,0 +1,26 @@
+{
+  "source_samples": 6682,
+  "source_hz_median": 60.00000000000341,
+  "playback_hz": 60.0,
+  "duration_s": 111.35,
+  "timestamp_interpolation": true,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260717_133841_open3d_partial\\hand_calibrated\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -0.1830985071726124,
+    0.0880449543582408
+  ],
+  "y_range_m": [
+    -0.0067915575073138,
+    0.1873482012643806
+  ],
+  "z_range_m": [
+    -0.1542493399717031,
+    0.1017164629726891
+  ],
+  "final_xyz_m": [
+    -0.0022192289135985,
+    0.043431253827776,
+    -0.1193840393440845
+  ],
+  "axis_label_prefix": "hand"
+}

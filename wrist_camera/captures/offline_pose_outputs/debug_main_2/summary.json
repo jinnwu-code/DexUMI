@@ -1,0 +1,21 @@
+{
+  "session": "wrist_camera\\recordings\\session_20260703_104414",
+  "output_dir": "wrist_camera\\captures\\offline_pose_outputs\\debug_main_2",
+  "processed_frames": 2,
+  "success_count_excluding_first": 1,
+  "failure_count": 0,
+  "success_rate_excluding_first": 1.0,
+  "final_xyz_m": [
+    3e-06,
+    0.0,
+    0.0001
+  ],
+  "method": "hybrid",
+  "backend": "opencv_pnp",
+  "process_every": 1,
+  "odom_size": [
+    320,
+    240
+  ],
+  "max_depth_m": 1.0
+}

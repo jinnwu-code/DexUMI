@@ -1,0 +1,75 @@
+{
+  "calibration_file": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\calibration\\iphone_to_hand_axes.json",
+  "calibration_name": "iphone_record3d_to_jinn_hand_axes_initial_guess",
+  "calibration_provisional": true,
+  "zero_seconds_requested": 1.5,
+  "zero_search_seconds": 6.0,
+  "zero_window_start_s": 1.4000000000000001,
+  "zero_window_end_s": 2.9000000000000004,
+  "zero_sample_count": 89,
+  "zero_translation_range_mm": [
+    4.592,
+    2.337,
+    2.047
+  ],
+  "hand_coordinate_convention": {
+    "x_positive": "left",
+    "y_positive": "forward",
+    "z_positive": "down"
+  },
+  "axis_matrix_hand_from_iphone_zeroed": [
+    [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "translation_m_in_hand_frame": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sample_count": 1395,
+  "duration_s": 23.280999999959022,
+  "estimated_hz": 59.87715304335955,
+  "xyz_min_m": [
+    -0.02673,
+    -0.077145,
+    -0.017863
+  ],
+  "xyz_max_m": [
+    0.073938,
+    0.028657,
+    0.047884
+  ],
+  "final_xyz_m": [
+    0.010772,
+    -0.00705,
+    0.01716
+  ],
+  "max_distance_from_start_m": 0.07794040112831394,
+  "final_distance_from_start_m": 0.021452682614327662,
+  "max_rotation_from_start_deg": 67.10426098289608,
+  "final_rotation_from_start_deg": 7.093628996515982,
+  "final_rpy_deg": {
+    "roll_x_deg": -3.5155516445313197,
+    "pitch_y_deg": -0.02946986897731404,
+    "yaw_z_deg": -6.161199017770456
+  },
+  "session": "iphone_wrist_20260727_145913",
+  "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145913",
+  "trajectory_csv": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145913\\trajectory.csv",
+  "raw_record3d_csv": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145913\\raw_record3d_pose.csv",
+  "stop_reason": "keyboard_interrupt",
+  "recorder_error": null
+}

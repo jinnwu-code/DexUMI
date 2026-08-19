@@ -1,0 +1,22 @@
+{
+  "samples": 234,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260716_141605_open3d_partial\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -0.0573986286341645,
+    0.3349722213924783
+  ],
+  "y_range_m": [
+    -0.1642105346964982,
+    0.0260292072602844
+  ],
+  "z_range_m": [
+    -0.0185919811111735,
+    0.1027927673931421
+  ],
+  "final_xyz_m": [
+    0.1860757394212579,
+    -0.0503660647946706,
+    -0.0177977492766659
+  ],
+  "axis_label_prefix": "camera"
+}

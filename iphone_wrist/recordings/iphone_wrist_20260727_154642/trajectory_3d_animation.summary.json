@@ -1,0 +1,28 @@
+{
+  "source_samples": 1440,
+  "source_hz_median": 62.499999987267074,
+  "playback_hz": 60.0,
+  "duration_s": 45.53200000000652,
+  "timestamp_interpolation": true,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_154642\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -0.3595925153782269,
+    0.2053329931695013
+  ],
+  "y_range_m": [
+    -0.2961535438933097,
+    0.1403953234838688
+  ],
+  "z_range_m": [
+    -0.1342957658468013,
+    0.003537478990114
+  ],
+  "final_xyz_m": [
+    -0.1579856180071225,
+    -0.0538452440846341,
+    -0.1033296322005854
+  ],
+  "axis_label_prefix": "hand",
+  "has_rotation_vector_deg": true,
+  "has_euler_xyz_deg": true
+}

@@ -1,0 +1,28 @@
+{
+  "args": {
+    "list": false,
+    "device": null,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "frames": 600,
+    "odom_width": 320,
+    "odom_height": 240,
+    "process_every": 2,
+    "async_capture": true,
+    "queue_size": 1,
+    "output_dir": "wrist_camera\\captures\\rgbd_odometry_output",
+    "preview": true,
+    "max_depth_m": 1.0,
+    "method": "hybrid",
+    "save_every": 0,
+    "status_every": 10,
+    "quiet": false
+  },
+  "detected_serials": [
+    "335122270271"
+  ],
+  "device_serial": "335122270271",
+  "pose_convention": "Each pose is an accumulated world_from_camera transform, initialized to identity for the first frame.",
+  "warning": "This is visual odometry, not loop-closing global SLAM. Expect drift, especially with fast motion, textureless scenes, reflective surfaces, or poor depth."
+}

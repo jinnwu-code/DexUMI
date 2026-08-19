@@ -1,0 +1,17 @@
+{
+  "session": "wrist_camera\\recordings\\session_20260703_104414",
+  "output_dir": "C:\\Users\\puyan\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\0_Graduate Students\\Tianqin Puyang\\Jinn_DexUMI\\wrist_camera\\captures\\basic_slam_outputs\\session_20260703_104414",
+  "processed_frames": 90,
+  "success_count_excluding_first": 89,
+  "failure_count": 0,
+  "success_rate_excluding_first": 1.0,
+  "keyframes": 6,
+  "loop_candidates": 3,
+  "sparse_map_points": 471,
+  "final_xyz_m": [
+    2.3e-05,
+    -0.001616,
+    -0.0007
+  ],
+  "notes": "Basic keyframe RGB-D SLAM baseline: tracking + keyframes + sparse map + loop candidates. Loop candidates are diagnostics only; no pose-graph optimization is applied yet."
+}

@@ -1,0 +1,28 @@
+{
+  "source_samples": 2475,
+  "source_hz_median": 62.499999987267074,
+  "playback_hz": 60.0,
+  "duration_s": 41.46900000004098,
+  "timestamp_interpolation": true,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400\\rezero_1p5s\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -0.4542318693943653,
+    0.0020579353438354
+  ],
+  "y_range_m": [
+    -0.1695620003336702,
+    0.0025632293823788
+  ],
+  "z_range_m": [
+    -0.1936274482850304,
+    0.1324640634534549
+  ],
+  "final_xyz_m": [
+    -0.0695426177576619,
+    -0.1308762653380524,
+    -0.1019127636499561
+  ],
+  "axis_label_prefix": "hand",
+  "has_rotation_vector_deg": true,
+  "has_euler_xyz_deg": true
+}

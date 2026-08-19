@@ -1,0 +1,64 @@
+{
+  "session": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\recordings\\d405_motion_capture_20260714_221449",
+  "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260714_221449_open3d_partial",
+  "processed_frames": 678,
+  "success_count_excluding_first": 677,
+  "failure_count": 0,
+  "success_rate_excluding_first": 1.0,
+  "final_xyz_m": [
+    0.032472,
+    -0.070426,
+    -0.044561
+  ],
+  "raw_frame_to_frame_metrics": {
+    "path_length_m": 1.2043513328325703,
+    "max_distance_from_start_m": 0.15943867003716616,
+    "max_distance_frame": 285,
+    "final_distance_from_start_m": 0.0894428768353961,
+    "max_rotation_from_start_deg": 90.15137238683198,
+    "max_rotation_frame": 299,
+    "final_rotation_from_start_deg": 16.206071578943444,
+    "xyz_min_m": [
+      -0.09642,
+      -0.073597,
+      -0.045125
+    ],
+    "xyz_max_m": [
+      0.065474,
+      0.009535,
+      0.143091
+    ]
+  },
+  "output_trajectory_metrics": {
+    "path_length_m": 1.2043513328325703,
+    "max_distance_from_start_m": 0.15943867003716616,
+    "max_distance_frame": 285,
+    "final_distance_from_start_m": 0.0894428768353961,
+    "max_rotation_from_start_deg": 90.15137238683198,
+    "max_rotation_frame": 299,
+    "final_rotation_from_start_deg": 16.206071578943444,
+    "xyz_min_m": [
+      -0.09642,
+      -0.073597,
+      -0.045125
+    ],
+    "xyz_max_m": [
+      0.065474,
+      0.009535,
+      0.143091
+    ]
+  },
+  "return_loop": {
+    "requested": false,
+    "accepted": false,
+    "reason": "not_requested"
+  },
+  "method": "hybrid",
+  "backend": "open3d",
+  "process_every": 1,
+  "odom_size": [
+    320,
+    240
+  ],
+  "max_depth_m": 1.0
+}

@@ -1,0 +1,22 @@
+{
+  "samples": 234,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260716_141605_open3d_partial\\hand_calibrated\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -0.0814520797029321,
+    0.3184596954292675
+  ],
+  "y_range_m": [
+    -0.1572420862498448,
+    0.0128328169477665
+  ],
+  "z_range_m": [
+    -0.0033745192126444,
+    0.178332130819482
+  ],
+  "final_xyz_m": [
+    0.1791031012578633,
+    -0.0609134808742603,
+    0.0411011937902117
+  ],
+  "axis_label_prefix": "hand"
+}

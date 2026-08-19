@@ -1,0 +1,67 @@
+{
+  "calibration_file": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\calibration\\iphone_to_hand_axes.json",
+  "calibration_name": "iphone_record3d_to_jinn_hand_axes_initial_guess",
+  "calibration_provisional": true,
+  "zero_seconds_requested": 3.0,
+  "zero_sample_count": 180,
+  "hand_coordinate_convention": {
+    "x_positive": "left",
+    "y_positive": "forward",
+    "z_positive": "down"
+  },
+  "axis_matrix_hand_from_iphone_zeroed": [
+    [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "translation_m_in_hand_frame": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sample_count": 2475,
+  "duration_s": 41.46900000004098,
+  "estimated_hz": 59.659022402217445,
+  "xyz_min_m": [
+    -0.415533,
+    -0.165852,
+    -0.188107
+  ],
+  "xyz_max_m": [
+    0.038844,
+    0.009818,
+    0.136512
+  ],
+  "final_xyz_m": [
+    -0.034326,
+    -0.125079,
+    -0.102568
+  ],
+  "max_distance_from_start_m": 0.4229280023821268,
+  "final_distance_from_start_m": 0.16535822964592845,
+  "max_rotation_from_start_deg": 179.65805997115658,
+  "final_rotation_from_start_deg": 26.1897567592548,
+  "final_rpy_deg": {
+    "roll_x_deg": 5.551651901445603,
+    "pitch_y_deg": -0.1766247135937245,
+    "yaw_z_deg": -25.61259928501435
+  },
+  "session": "iphone_wrist_20260727_145400",
+  "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400",
+  "trajectory_csv": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400\\trajectory.csv",
+  "raw_record3d_csv": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400\\raw_record3d_pose.csv",
+  "stop_reason": "keyboard_interrupt",
+  "recorder_error": null
+}

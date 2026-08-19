@@ -1,0 +1,96 @@
+{
+  "session": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\recordings\\d405_motion_capture_20260716_152258",
+  "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260716_152258_open3d_loop",
+  "processed_frames": 825,
+  "success_count_excluding_first": 824,
+  "failure_count": 0,
+  "success_rate_excluding_first": 1.0,
+  "final_xyz_m": [
+    0.003773,
+    0.007597,
+    -0.005302
+  ],
+  "raw_frame_to_frame_metrics": {
+    "path_length_m": 1.4608805246247853,
+    "max_distance_from_start_m": 0.20913444586053576,
+    "max_distance_frame": 741,
+    "final_distance_from_start_m": 0.13725689658338613,
+    "max_rotation_from_start_deg": 113.4133281172912,
+    "max_rotation_frame": 607,
+    "final_rotation_from_start_deg": 71.04966350977325,
+    "xyz_min_m": [
+      -0.061871,
+      -0.122181,
+      -0.025021
+    ],
+    "xyz_max_m": [
+      0.207124,
+      0.014288,
+      0.140714
+    ]
+  },
+  "output_trajectory_metrics": {
+    "path_length_m": 1.5249257651563757,
+    "max_distance_from_start_m": 0.19623672892643776,
+    "max_distance_frame": 741,
+    "final_distance_from_start_m": 0.010003482994543096,
+    "max_rotation_from_start_deg": 108.80235081434289,
+    "max_rotation_frame": 740,
+    "final_rotation_from_start_deg": 3.625429539656856,
+    "xyz_min_m": [
+      -0.090468,
+      -0.027954,
+      -0.020892
+    ],
+    "xyz_max_m": [
+      0.178206,
+      0.139216,
+      0.152914
+    ]
+  },
+  "return_loop": {
+    "requested": true,
+    "registration_success": true,
+    "accepted": true,
+    "start_frame": 0,
+    "end_frame": 824,
+    "measured_translation_m": 0.012618377494187628,
+    "measured_rotation_deg": 4.982787090033105,
+    "information_trace": 9518.032694031097,
+    "transform_start_to_end": [
+      [
+        0.999317931,
+        0.011074074,
+        0.035228367,
+        -0.004756593
+      ],
+      [
+        -0.013810673,
+        0.996825353,
+        0.078412252,
+        -0.0092507
+      ],
+      [
+        -0.034248186,
+        -0.078845297,
+        0.99629839,
+        0.007143026
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "reason": "accepted_and_optimized"
+  },
+  "method": "hybrid",
+  "backend": "open3d",
+  "process_every": 1,
+  "odom_size": [
+    320,
+    240
+  ],
+  "max_depth_m": 1.0
+}

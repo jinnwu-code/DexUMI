@@ -1,0 +1,85 @@
+{
+  "calibration_name": "D405 optical frame to hand pointing frame",
+  "source": "SolidWorks Measure: camera coordinate system selected first, hand hollow-cylinder coordinate system selected second",
+  "transform_direction": "camera_from_hand",
+  "rotation": {
+    "method": "tait_bryan_xyz",
+    "roll_x_deg": 13.0,
+    "pitch_y_deg": 14.01,
+    "yaw_z_deg": 5.7,
+    "matrix_composition": "Rz(yaw) @ Ry(pitch) @ Rx(roll)"
+  },
+  "translation_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "translation_source": {
+    "method": "SolidWorks front/back camera body plane centers measured relative to wrist pivot, then remapped into the hand coordinate convention",
+    "front_plane_center_to_wrist_cad_mm": [
+      41.41,
+      68.0,
+      25.85
+    ],
+    "back_plane_center_to_wrist_cad_mm": [
+      42.39,
+      70.28,
+      50.65
+    ],
+    "estimated_camera_center_to_wrist_cad_mm": [
+      41.9,
+      69.14,
+      38.25
+    ],
+    "cad_to_hand_axis_map": [
+      "X_hand = X_cad",
+      "Y_hand = Z_cad",
+      "Z_hand = -Y_cad"
+    ],
+    "estimated_camera_center_to_wrist_hand_mm": [
+      41.9,
+      38.25,
+      -69.14
+    ],
+    "translation_m_meaning": "currently disabled because the CAD lever-arm estimate improved rotation centering but degraded the live path trace; keep zero until empirical pivot calibration is run"
+  },
+  "output_hand_axes_in_measured_hand_frame": [
+    [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "coordinate_remap": {
+    "position_equations": [
+      "X_hand = -X_current",
+      "Y_hand = Z_current",
+      "Z_hand = Y_current"
+    ],
+    "reason": "Desired hand convention is +X left, +Y forward, +Z down."
+  },
+  "rebase_to_initial_hand_frame": true,
+  "provisional": true,
+  "axis_definition": {
+    "x": "positive X points left; negative X points right",
+    "y": "positive Y points forward through the hollow opening; negative Y points backward",
+    "z": "positive Z points down; negative Z points up"
+  },
+  "notes": [
+    "The rotation is applied as a rigid camera_from_hand extrinsic transform.",
+    "The output hand basis is a proper right-handed remap from D405-style axes: X_hand=-X_current, Y_hand=Z_current, Z_hand=Y_current.",
+    "SolidWorks documents that angular rotation results are displayed as positive values, so the three signs and selected-coordinate-system direction must be verified with a simple physical motion test.",
+    "The CAD measurement axes were remapped before translation was added: CAD X remains hand X, CAD Z becomes hand Y because it is physical forward/back, and CAD Y becomes -hand Z because it is physical upward while +hand Z points down.",
+    "The CAD lever-arm measurement is preserved above but disabled in translation_m for now. A reliable pivot correction should be estimated from a pure wrist-rotation recording so the code can minimize observed wrist sway directly."
+  ]
+}

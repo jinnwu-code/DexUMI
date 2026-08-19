@@ -1,0 +1,34 @@
+{
+  "fusion": "D405 hand-calibrated tx/ty/tz + iPhone Record3D relative orientation",
+  "d405_trajectory": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_iphone_motion_capture_20260726_142401_open3d_partial\\hand_calibrated\\trajectory.csv",
+  "recording_session": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\recordings\\d405_iphone_motion_capture_20260726_142401",
+  "iphone_trajectory": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\recordings\\d405_iphone_motion_capture_20260726_142401_iphone_tmp\\sidecars\\iphone_pose\\trajectory.csv",
+  "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_iphone_motion_capture_20260726_142401_d405_xyz_iphone_angles",
+  "pose_count": 1567,
+  "time_offset_s": 0.0,
+  "sync_gap_mean_ms": 3.223994894496426,
+  "sync_gap_p95_ms": 16.00000000325963,
+  "sync_gap_max_ms": 156.00000001722947,
+  "sync_gap_warning_count": 0,
+  "max_sync_gap_s": 0.25,
+  "xyz_min_m": {
+    "tx_m": -3.582116,
+    "ty_m": -5.86694,
+    "tz_m": -0.020857
+  },
+  "xyz_max_m": {
+    "tx_m": 2.098304,
+    "ty_m": 2.069773,
+    "tz_m": 3.785141
+  },
+  "final_xyz_m": {
+    "tx_m": -0.982113,
+    "ty_m": -3.694356,
+    "tz_m": 0.93363
+  },
+  "final_rpy_deg": {
+    "roll_x_deg": 2.312,
+    "pitch_y_deg": 5.188,
+    "yaw_z_deg": -6.262
+  }
+}

@@ -1,0 +1,3 @@
+processed_index,frame_index,timestamp_s,color_frame_number,depth_frame_number,success,backend,matches,points_3d,inliers,tx_m,ty_m,tz_m,qw,qx,qy,qz,pose_0,pose_1,pose_2,pose_3,pose_4,pose_5,pose_6,pose_7,pose_8,pose_9,pose_10,pose_11,pose_12,pose_13,pose_14,pose_15
+0,0,0.0,1,16,True,opencv_pnp,0,0,0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+1,1,0.03333333333333333,2,17,True,opencv_pnp,291,181,181,3.083319658451697e-06,0.0,9.999999747378752e-05,1.0,0.0,0.0,0.0,1.0,0.0,0.0,3.083319658451697e-06,0.0,1.0,0.0,0.0,0.0,0.0,1.0,9.999999747378752e-05,0.0,0.0,0.0,1.0

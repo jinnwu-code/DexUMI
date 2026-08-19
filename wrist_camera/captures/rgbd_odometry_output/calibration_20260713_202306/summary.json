@@ -1,0 +1,16 @@
+{
+  "samples": 207,
+  "successful_transitions": 206,
+  "failed_transitions": 0,
+  "success_rate_excluding_origin": 1.0,
+  "max_distance_from_start_m": 0.0900031917088642,
+  "final_translation_closure_error_m": 0.04343473362273679,
+  "final_rotation_closure_error_deg": 10.885999435825408,
+  "calibration_quality": "review_closure_drift",
+  "quality_thresholds": {
+    "minimum_success_rate": 0.9,
+    "good_translation_closure_m": 0.02,
+    "good_rotation_closure_deg": 5.0
+  },
+  "interpretation": "For a calibration run, the operator should return the D405 to its starting pose before the final hold. Closure error then estimates short-run marker-free odometry drift; it is not an absolute accuracy guarantee."
+}

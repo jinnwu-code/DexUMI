@@ -1,0 +1,9 @@
+{
+  "dataset_format": "iphone_handbase_calibration_v1",
+  "created_at": "2026-08-19T00:45:03",
+  "right_hand_body": "openarm_right_hand_base_link",
+  "pose_source": "record3d_iphone",
+  "pose_endpoint": "127.0.0.1:5025",
+  "robot_state_endpoint": "127.0.0.1:5016",
+  "sampling": "one pose pair per Capture Point click"
+}

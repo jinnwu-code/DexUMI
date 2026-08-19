@@ -1,0 +1,93 @@
+{
+  "codebase_version": "jinn-dexumi-lerobot-export-v0",
+  "exported_at": "2026-07-03T16:12:47.987611+00:00",
+  "source_session": "wrist_camera\\recordings\\session_20260703_104414",
+  "fps": 30,
+  "robot_type": "dexumi_jinn_hand",
+  "total_episodes": 1,
+  "total_frames": 872,
+  "total_tasks": 1,
+  "data_path": "data/chunk-000/file-000.parquet",
+  "video_path": "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
+  "features": {
+    "timestamp": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ]
+    },
+    "observation.state": {
+      "dtype": "float32",
+      "shape": [
+        6
+      ],
+      "names": [
+        "ch0_scaled",
+        "ch1_scaled",
+        "ch2_scaled",
+        "ch3_scaled",
+        "ch4_scaled",
+        "ch5_scaled"
+      ]
+    },
+    "observation.state.raw_encoder": {
+      "dtype": "float32",
+      "shape": [
+        6
+      ],
+      "names": [
+        "ch0_raw",
+        "ch1_raw",
+        "ch2_raw",
+        "ch3_raw",
+        "ch4_raw",
+        "ch5_raw"
+      ]
+    },
+    "observation.images.wrist": {
+      "dtype": "video",
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "info": {
+        "video.fps": 30,
+        "video.codec": "mp4v",
+        "video.path": "videos/observation.images.wrist/chunk-000/file-000.mp4"
+      }
+    },
+    "observation.depth.wrist": {
+      "dtype": "uint16",
+      "shape": [
+        480,
+        640
+      ],
+      "sidecar": "sidecars/camera/depth_chunks/depth_chunk_*.npz",
+      "note": "Depth is copied as lossless uint16 sidecar chunks; RGB/state are training-facing fields."
+    },
+    "task": {
+      "dtype": "string",
+      "shape": [
+        1
+      ]
+    }
+  },
+  "actual_files": {
+    "data": "data\\chunk-000\\file-000.parquet",
+    "video": "videos\\observation.images.wrist\\chunk-000\\file-000.mp4",
+    "tasks": "meta\\tasks.parquet",
+    "episodes": "meta\\episodes\\chunk-000\\file-000.parquet",
+    "stats": "meta/stats.json",
+    "validation": "meta/validation_report.json"
+  },
+  "calibration": {
+    "path": "C:\\Users\\puyan\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\0_Graduate Students\\Tianqin Puyang\\Jinn_DexUMI\\joint_encoder\\calibration\\ads1256_encoder_calibration_0_1000.json",
+    "mode": "recomputed_from_raw"
+  }
+}

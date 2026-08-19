@@ -1,0 +1,21 @@
+{
+  "samples": 90,
+  "output": "C:\\Users\\puyan\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\0_Graduate Students\\Tianqin Puyang\\Jinn_DexUMI\\wrist_camera\\captures\\basic_slam_outputs\\session_20260703_104414\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -5.1688432871027147e-05,
+    0.000210072494769
+  ],
+  "y_range_m": [
+    -0.0023060293860853,
+    0.0
+  ],
+  "z_range_m": [
+    -0.000899999977264,
+    0.0002999999924213
+  ],
+  "final_xyz_m": [
+    2.3474509557108963e-05,
+    -0.0016164608443275,
+    -0.0006999999823165
+  ]
+}

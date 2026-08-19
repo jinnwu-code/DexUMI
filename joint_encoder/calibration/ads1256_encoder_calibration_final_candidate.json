@@ -1,0 +1,74 @@
+{
+  "description": "Candidate final calibration from joint_encoder/logs/final_joint_calibration.txt. Ranges include a 2% margin. Validate live before replacing the active calibration.",
+  "source_log": "joint_encoder/logs/final_joint_calibration.txt",
+  "scale_min": 0,
+  "scale_max": 1000,
+  "channels": {
+    "0": {
+      "name": "thumb_index_spread",
+      "raw_min": 1766952,
+      "raw_max": 2448626,
+      "raw_span": 681674,
+      "scaled_min": 0,
+      "scaled_max": 1000,
+      "invert": false,
+      "higher_meaning": "thumb farther from index finger",
+      "endpoint_adjustment": "Open endpoint tightened after live validation showed a minimum scaled value of 51."
+    },
+    "1": {
+      "name": "thumb_palm_swing",
+      "raw_min": 2713184,
+      "raw_max": 3929830,
+      "raw_span": 1216646,
+      "scaled_min": 0,
+      "scaled_max": 1000,
+      "invert": true,
+      "higher_meaning": "thumb closer to palm",
+      "endpoint_adjustment": "Closed endpoint tightened after live validation showed a maximum scaled value of 912."
+    },
+    "2": {
+      "name": "index_flexion",
+      "raw_min": 4120609,
+      "raw_max": 5318153,
+      "raw_span": 1197544,
+      "scaled_min": 0,
+      "scaled_max": 1000,
+      "invert": false,
+      "higher_meaning": "finger more closed",
+      "endpoint_adjustment": "Open endpoint tightened after live validation showed a minimum scaled value of 64."
+    },
+    "3": {
+      "name": "middle_flexion",
+      "raw_min": 4191219,
+      "raw_max": 5335128,
+      "raw_span": 1143909,
+      "scaled_min": 0,
+      "scaled_max": 1000,
+      "invert": false,
+      "higher_meaning": "finger more closed",
+      "endpoint_adjustment": "Open endpoint tightened after live validation showed a minimum scaled value of 70."
+    },
+    "4": {
+      "name": "ring_flexion",
+      "raw_min": 4258903,
+      "raw_max": 5418113,
+      "raw_span": 1159210,
+      "scaled_min": 0,
+      "scaled_max": 1000,
+      "invert": false,
+      "higher_meaning": "finger more closed",
+      "endpoint_adjustment": "Open endpoint tightened after live validation showed a minimum scaled value of 71."
+    },
+    "5": {
+      "name": "pinky_flexion",
+      "raw_min": 4156950,
+      "raw_max": 5342368,
+      "raw_span": 1185418,
+      "scaled_min": 0,
+      "scaled_max": 1000,
+      "invert": false,
+      "higher_meaning": "finger more closed",
+      "endpoint_adjustment": "Open endpoint tightened after live validation showed a minimum scaled value of 42."
+    }
+  }
+}

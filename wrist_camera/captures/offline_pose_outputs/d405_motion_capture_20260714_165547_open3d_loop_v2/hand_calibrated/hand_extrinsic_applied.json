@@ -1,0 +1,57 @@
+{
+  "source_trajectory": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260714_165547_open3d_loop_v2\\trajectory.csv",
+  "calibration_file": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\calibration\\d405_to_hand_extrinsic.json",
+  "calibration_name": "D405 optical frame to hand pointing frame",
+  "provisional": true,
+  "pose_convention": "initial_hand_from_current_hand",
+  "camera_from_hand_matrix": [
+    [
+      -0.9654561377,
+      0.257062216,
+      -0.0425847783,
+      0.0
+    ],
+    [
+      -0.0963653336,
+      -0.2004106157,
+      0.9749611826,
+      0.0
+    ],
+    [
+      0.2420912405,
+      0.9453859541,
+      0.2182595451,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "coordinate_remap": {
+    "position_equations": [
+      "X_hand = -X_current",
+      "Y_hand = Z_current",
+      "Z_hand = Y_current"
+    ],
+    "reason": "Desired hand convention is +X left, +Y forward, +Z down."
+  },
+  "frame_count": 895,
+  "final_xyz_m": [
+    -0.000258,
+    -0.000291,
+    -0.000707
+  ],
+  "xyz_min_m": [
+    -0.03064,
+    -0.011908,
+    -0.02818
+  ],
+  "xyz_max_m": [
+    0.09239,
+    0.07886,
+    0.119371
+  ]
+}

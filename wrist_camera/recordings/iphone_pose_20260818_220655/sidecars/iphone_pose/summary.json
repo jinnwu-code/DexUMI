@@ -1,0 +1,10 @@
+{
+  "session": "iphone_pose_20260818_220655",
+  "output_dir": "/home/jinnn/DexUMI/wrist_camera/recordings/iphone_pose_20260818_220655/sidecars/iphone_pose",
+  "trajectory_csv": "/home/jinnn/DexUMI/wrist_camera/recordings/iphone_pose_20260818_220655/sidecars/iphone_pose/trajectory.csv",
+  "sample_count": 198,
+  "duration_s": 3.2716213050298393,
+  "estimated_hz": 60.214793104913845,
+  "stop_reason": "duration",
+  "recorder_error": null
+}

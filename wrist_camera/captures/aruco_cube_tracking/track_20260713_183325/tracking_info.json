@@ -1,0 +1,9 @@
+{
+  "created_local": "2026-07-13T18:35:19.900736-05:00",
+  "calibration": "wrist_camera\\calibration\\aruco_cube.json",
+  "device_serial": "335122270271",
+  "frames": 3347,
+  "tracked_frames": 3007,
+  "pose_csv": "wrist_camera\\captures\\aruco_cube_tracking\\track_20260713_183325\\wrist_pose.csv",
+  "pose_definition": "cube_from_camera maps D405 optical-frame coordinates into the cube/anchor frame. zero_camera is camera motion relative to the pose captured by pressing Z."
+}

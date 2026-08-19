@@ -1,0 +1,126 @@
+{
+  "args": {
+    "session": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\recordings\\d405_motion_capture_20260716_172852",
+    "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_motion_capture_20260716_172852_open3d_partial",
+    "odom_width": 320,
+    "odom_height": 240,
+    "process_every": 1,
+    "start_frame": 0,
+    "max_frames": 0,
+    "max_depth_m": 1.0,
+    "method": "hybrid",
+    "backend": "open3d",
+    "features": 2000,
+    "min_matches": 30,
+    "min_inliers": 12,
+    "preview": false,
+    "save_preview": false,
+    "status_every": 100,
+    "quiet": false,
+    "debug": false,
+    "optimize_return_loop": false,
+    "return_loop_max_translation_m": 0.1,
+    "return_loop_max_rotation_deg": 20.0,
+    "return_loop_preference": 2.0
+  },
+  "source_session_info": {
+    "codebase_version": "jinn-dexumi-raw-lerobot-inspired",
+    "camera_role": {
+      "primary": "wrist_rgb_observation",
+      "dexumi_equivalent": "OAK-1 W camera_0",
+      "video_key": "observation.images.wrist",
+      "depth_role": "optional_auxiliary_observation",
+      "provides_wrist_6dof_pose": false
+    },
+    "fps": 30,
+    "total_episodes": 1,
+    "total_frames": 1687,
+    "total_tasks": 1,
+    "data_path": "data/chunk-000/file-000.parquet",
+    "video_path": "videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
+    "actual_files": {
+      "data": "data\\chunk-000\\file-000.parquet",
+      "video": "videos\\observation.images.wrist\\chunk-000\\file-000.mp4",
+      "episodes": "meta\\episodes\\chunk-000\\file-000.parquet",
+      "tasks": "meta\\tasks.parquet"
+    },
+    "features": {
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ]
+      },
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          6
+        ],
+        "names": [
+          "ch0_scaled",
+          "ch1_scaled",
+          "ch2_scaled",
+          "ch3_scaled",
+          "ch4_scaled",
+          "ch5_scaled"
+        ]
+      },
+      "observation.state.raw_encoder": {
+        "dtype": "float32",
+        "shape": [
+          6
+        ],
+        "names": [
+          "ch0_raw",
+          "ch1_raw",
+          "ch2_raw",
+          "ch3_raw",
+          "ch4_raw",
+          "ch5_raw"
+        ]
+      },
+      "observation.images.wrist": {
+        "dtype": "video",
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ],
+        "info": {
+          "video.fps": 30,
+          "video.codec": "mp4v",
+          "video.path": "videos/observation.images.wrist/chunk-000/file-000.mp4"
+        }
+      },
+      "observation.depth.wrist": {
+        "dtype": "uint16",
+        "shape": [
+          480,
+          640
+        ],
+        "sidecar": "sidecars/camera/depth_chunks/depth_chunk_*.npz",
+        "note": "Exact RealSense depth sidecar. Convert to LeRobot HEVC gray12le depth video later."
+      },
+      "task": {
+        "dtype": "string",
+        "shape": [
+          1
+        ]
+      }
+    },
+    "notes": [
+      "This is a LeRobot-inspired raw session, not yet a fully finalized LeRobotDataset.",
+      "The D405 RGB video is the primary wrist observation and functional replacement for DexUMI's OAK-1 W camera_0 stream.",
+      "Use data/chunk-000/file-000.* as the frame table and videos/observation.images.wrist/chunk-000/file-000.mp4 as the training-facing RGB video.",
+      "Depth is stored losslessly as uint16 sidecar chunks for debugging and later conversion.",
+      "The D405 does not provide the iPhone/Record3D ARKit 6-DoF wrist pose stream."
+    ]
+  },
+  "pose_convention": "world_from_camera transform, initialized to identity at the first processed frame.",
+  "processing_note": "Frame-to-frame visual odometry without loop correction; expect drift."
+}

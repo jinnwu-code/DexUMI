@@ -1,0 +1,21 @@
+{
+  "data_rows": 872,
+  "video_opened": true,
+  "video_frames": 872,
+  "video_fps": 30.0,
+  "depth_frames": 872,
+  "depth_chunks": 8,
+  "timestamps_monotonic": true,
+  "state_length_ok": true,
+  "video_frame_count_matches": true,
+  "depth_frame_count_matches": true,
+  "encoder_camera_abs_delta_ms_mean": 7.254587155963303,
+  "encoder_camera_abs_delta_ms_p95": 16.0,
+  "encoder_camera_abs_delta_ms_max": 16.0,
+  "passed": true,
+  "source_session": "wrist_camera\\recordings\\session_20260703_104414",
+  "output": "C:\\Users\\puyan\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\0_Graduate Students\\Tianqin Puyang\\Jinn_DexUMI\\dataset_packaging\\lerobot_exports\\session_20260703_104414",
+  "depth_copied": true,
+  "depth_frames_copied": 872,
+  "depth_chunks_copied": 8
+}

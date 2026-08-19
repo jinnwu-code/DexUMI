@@ -1,0 +1,20 @@
+{
+  "args": {
+    "list": false,
+    "device": "335122270271",
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "frames": 1,
+    "output_dir": "wrist_camera\\captures\\camera_test_output",
+    "preview": false,
+    "save_every": 0,
+    "aruco": false,
+    "marker_length_m": 0.04,
+    "dictionary": "DICT_4X4_50"
+  },
+  "detected_serials": [
+    "335122270271"
+  ],
+  "note": "Pose is only populated when --aruco is enabled and a marker is detected."
+}

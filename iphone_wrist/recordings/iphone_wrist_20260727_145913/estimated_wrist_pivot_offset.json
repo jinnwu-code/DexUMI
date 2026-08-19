@@ -1,0 +1,44 @@
+{
+  "source_session": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145913",
+  "calibration_file": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\calibration\\iphone_to_hand_axes.json",
+  "calibration_name": "iphone_record3d_to_jinn_hand_axes_initial_guess",
+  "zero_window_start_s": 1.4000000000000001,
+  "zero_window_end_s": 2.9000000000000004,
+  "zero_sample_count": 19,
+  "zero_translation_range_mm": [
+    3.822,
+    2.334,
+    2.035
+  ],
+  "offset_iphone_zeroed_frame_m": [
+    -0.037372599,
+    -0.056577912,
+    0.033455331
+  ],
+  "offset_iphone_zeroed_frame_mm": [
+    -37.373,
+    -56.578,
+    33.455
+  ],
+  "offset_hand_frame_m": [
+    -0.033455331,
+    0.056577912,
+    0.037372599
+  ],
+  "offset_hand_frame_mm": [
+    -33.455,
+    56.578,
+    37.373
+  ],
+  "rank": 3,
+  "singular_values": [
+    7.1993512531384924,
+    6.634798036277305,
+    6.305633618094871
+  ],
+  "uncorrected_sway_rms_mm": 34.6920437339475,
+  "corrected_sway_rms_mm": 19.656510617418288,
+  "uncorrected_sway_max_mm": 77.60326187872414,
+  "corrected_sway_max_mm": 36.07598440706095,
+  "accepted": true
+}

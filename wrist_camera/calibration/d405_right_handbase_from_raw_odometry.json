@@ -1,0 +1,91 @@
+{
+  "calibration_name": "D405 raw odometry to OpenArm right hand base",
+  "version": 1,
+  "created_at": "2026-07-31T20:12:02",
+  "source_dataset": "/home/jinnn/DexUMI/wrist_camera/calibration_datasets/d405_handbase/d405_handbase_calib_20260731_201042",
+  "transform_direction": "camera_from_hand",
+  "camera_from_hand_matrix": [
+    [
+      0.9670426543,
+      0.1855161741,
+      -0.1743910946,
+      0.1943930392
+    ],
+    [
+      -0.1724246805,
+      -0.026809157,
+      -0.9846578079,
+      0.1493075741
+    ],
+    [
+      -0.1873452276,
+      0.9822754289,
+      0.0060619687,
+      0.0100473461
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "hand_from_camera_matrix": [
+    [
+      0.9670426543,
+      -0.1724246805,
+      -0.1873452276,
+      -0.1603597275
+    ],
+    [
+      0.1855161741,
+      -0.026809157,
+      0.9822754289,
+      -0.0419295039
+    ],
+    [
+      -0.1743910946,
+      -0.9846578079,
+      0.0060619687,
+      0.1808563768
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "pose_conventions": {
+    "raw_camera_pose": "C0_T_Ct, raw D405 odometry reset at recording start",
+    "hand_base_relative_pose": "H0_T_Ht = inv(W_T_H0) @ W_T_Ht",
+    "application_formula": "H0_T_Ht_est = inv(camera_from_hand) @ C0_T_Ct @ camera_from_hand"
+  },
+  "optimization": {
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "cost": 1.7262312124278545,
+    "translation_weight": 1.0,
+    "rotation_weight": 0.1
+  },
+  "sample_stats": {
+    "episode_count": 1,
+    "episodes": [
+      {
+        "episode": "/home/jinnn/DexUMI/wrist_camera/calibration_datasets/d405_handbase/d405_handbase_calib_20260731_201042/episodes/episode_000",
+        "samples_total": 644,
+        "samples_used": 629
+      }
+    ],
+    "sample_count": 629
+  },
+  "fit_metrics": {
+    "translation_rmse_m": 0.07036608869640833,
+    "translation_mean_m": 0.06532844048903345,
+    "translation_p95_m": 0.10800809005542034,
+    "rotation_rmse_deg": 13.338592253222098,
+    "rotation_mean_deg": 11.09919734536049,
+    "rotation_p95_deg": 29.04733682775541
+  }
+}

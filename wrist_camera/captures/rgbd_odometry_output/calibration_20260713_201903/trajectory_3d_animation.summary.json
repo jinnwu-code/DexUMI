@@ -1,0 +1,21 @@
+{
+  "samples": 207,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\rgbd_odometry_output\\calibration_20260713_201903\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -0.0453484719510456,
+    0.0063798403119926
+  ],
+  "y_range_m": [
+    -0.0006441919184594,
+    0.051885810504878
+  ],
+  "z_range_m": [
+    -0.0293841261524719,
+    0.0931795407405087
+  ],
+  "final_xyz_m": [
+    -0.0117297213444216,
+    0.0478287460181547,
+    -0.0284073480975208
+  ]
+}

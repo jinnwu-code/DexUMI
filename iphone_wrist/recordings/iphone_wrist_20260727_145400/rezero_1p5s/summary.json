@@ -1,0 +1,66 @@
+{
+  "calibration_file": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\calibration\\iphone_to_hand_axes.json",
+  "calibration_name": "iphone_record3d_to_jinn_hand_axes_initial_guess",
+  "calibration_provisional": true,
+  "zero_seconds_requested": 1.5,
+  "zero_sample_count": 90,
+  "hand_coordinate_convention": {
+    "x_positive": "left",
+    "y_positive": "forward",
+    "z_positive": "down"
+  },
+  "axis_matrix_hand_from_iphone_zeroed": [
+    [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "translation_m_in_hand_frame": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sample_count": 2475,
+  "duration_s": 41.46900000004098,
+  "estimated_hz": 59.659022402217445,
+  "xyz_min_m": [
+    -0.454232,
+    -0.169562,
+    -0.193627
+  ],
+  "xyz_max_m": [
+    0.002058,
+    0.002563,
+    0.132464
+  ],
+  "final_xyz_m": [
+    -0.069543,
+    -0.130876,
+    -0.101913
+  ],
+  "max_distance_from_start_m": 0.46056864420354976,
+  "final_distance_from_start_m": 0.17986379265487654,
+  "max_rotation_from_start_deg": 179.85990310195527,
+  "final_rotation_from_start_deg": 27.082353654123807,
+  "final_rpy_deg": {
+    "roll_x_deg": 6.635350889930983,
+    "pitch_y_deg": -1.640838373697601,
+    "yaw_z_deg": -26.31656564858043
+  },
+  "session": "iphone_wrist_20260727_145400_rezero_1p5s",
+  "output_dir": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400\\rezero_1p5s",
+  "trajectory_csv": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400\\rezero_1p5s\\trajectory.csv",
+  "source_raw": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\iphone_wrist\\recordings\\iphone_wrist_20260727_145400\\raw_record3d_pose.csv",
+  "note": "Same raw recording reprocessed using zero_seconds=1.5 because the original 3.0 s zero window included motion."
+}

@@ -1,0 +1,20 @@
+name: jinn-dexumi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pyserial
+  # Conservative Windows plotting/numeric stack. Newer NumPy + MKL builds
+  # caused native 0xc06d007f crashes in np.linalg and matplotlib rendering.
+  - libblas=*=*openblas
+  - numpy<2
+  - matplotlib<3.9
+  - pandas<3
+  - pyarrow
+  - pip:
+      - rich
+      - pyrealsense2>=2.55,<2.59
+      - opencv-contrib-python==4.10.0.84
+      - open3d>=0.18,<0.20
+      - plotly>=6,<7

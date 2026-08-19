@@ -1,0 +1,10 @@
+{
+  "created_local": "2026-08-18T22:08:55.965297-05:00",
+  "device_index": 0,
+  "product_id": 4776,
+  "udid": "00008120-000C7DAA2138201E",
+  "frames": 597,
+  "latency_ms": 143.0,
+  "pose_csv": "wrist_camera/captures/iphone_record3d/iphone_20260818_220845/iphone_pose.csv",
+  "note": "Raw Record3D/ARKit camera pose. D405/encoder synchronization is not included yet."
+}

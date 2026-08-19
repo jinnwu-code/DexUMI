@@ -1,0 +1,28 @@
+{
+  "source_samples": 1567,
+  "source_hz_median": 60.00000000000021,
+  "playback_hz": 60.0,
+  "duration_s": 26.1,
+  "timestamp_interpolation": true,
+  "output": "C:\\Users\\weiyu\\Box\\MINIMAX Lab\\Undergraduate Resources\\2_Student Work\\1_Undergraduate\\Weiyu Lin\\Jinn_DexUMI\\wrist_camera\\captures\\offline_pose_outputs\\d405_iphone_motion_capture_20260726_142401_open3d_partial\\trajectory_3d_animation.html",
+  "x_range_m": [
+    -2.8973632639274154,
+    3.80548473018613
+  ],
+  "y_range_m": [
+    -0.0952921225309871,
+    4.06244920738133
+  ],
+  "z_range_m": [
+    -5.291658626898178,
+    2.803486677906362
+  ],
+  "final_xyz_m": [
+    -0.0412508550653283,
+    1.7452827856091726,
+    -3.5265790862361164
+  ],
+  "axis_label_prefix": "camera",
+  "has_rotation_vector_deg": false,
+  "has_euler_xyz_deg": false
+}
